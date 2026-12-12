@@ -116,6 +116,16 @@ python3 tools/countries.py add kenya
 | Namibia | [`namibia-law`](https://github.com/Datacraft-Law/namibia-law) | [`namibia-law-caselaw`](https://github.com/Datacraft-Law/namibia-law-caselaw) |
 | South Africa | [`south-africa-law`](https://github.com/Datacraft-Law/south-africa-law) | [`south-africa-law-caselaw`](https://github.com/Datacraft-Law/south-africa-law-caselaw) |
 
+## Other projects
+
+| Repository | What it is |
+| --- | --- |
+| [`nigerian-laws`](https://github.com/Datacraft-Law/nigerian-laws) | A compilation of the laws, enactments and subsidiary legislation of Nigeria. |
+| [`kenya_gazette`](https://github.com/Datacraft-Law/kenya_gazette) | Extraction of public land details from the Kenya Gazette. |
+| [`courtlistener`](https://github.com/Datacraft-Law/courtlistener) | A fork of CourtListener, a research system for US case law. A reference for building court decision search. |
+| [`legalcase`](https://github.com/Datacraft-Law/legalcase) | A fork of a discontinued legal case management project. |
+| [`legalmd`](https://github.com/Datacraft-Law/legalmd) | A JavaScript port of Legal Markdown, for writing contracts and legal documents in plain text. |
+
 ## Coverage and gaps
 
 - Case law is not yet available for Egypt, Eritrea, Somalia and South Sudan.
