@@ -127,6 +127,8 @@ python3 tools/countries.py add kenya
 | [`courtlistener`](https://github.com/Datacraft-Law/courtlistener) | A fork of CourtListener, a research system for US case law. A reference for building court decision search. |
 | [`legalcase`](https://github.com/Datacraft-Law/legalcase) | A fork of a discontinued legal case management project. |
 | [`legalmd`](https://github.com/Datacraft-Law/legalmd) | A JavaScript port of Legal Markdown, for writing contracts and legal documents in plain text. |
+| [`blacks-law-dictionary`](https://github.com/Datacraft-Law/blacks-law-dictionary) | Not a fork. The public domain 1891 and 1910 editions of *Black's Law Dictionary*: OCR text from several scans, page-image PDFs, and entries as JSON and Markdown. Later editions are still under copyright and are not included. |
+| [`world-constitutions-markdown`](https://github.com/Datacraft-Law/world-constitutions-markdown) | A fork of a 2013 collection of national constitutions in Markdown. It has no license, so check the upstream before reuse. |
 
 ## Other sources
 
